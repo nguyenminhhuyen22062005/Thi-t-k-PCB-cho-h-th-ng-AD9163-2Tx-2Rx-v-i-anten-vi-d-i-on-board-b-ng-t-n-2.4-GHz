@@ -1,0 +1,2 @@
+# Thi-t-k-PCB-cho-h-th-ng-AD9163-2Tx-2Rx-v-i-anten-vi-d-i-on-board-b-ng-t-n-2.4-GHz
+Sinh viên nghiên cứu datasheet và tài liệu tham khảo của chip AD9163, từ đó xây dựng yêu cầu hệ thống cho một bo mạch phát–thu 2Tx × 2Rx hoạt động ở băng tần 2.4 GHz. Nội dung chính bao gồm thiết kế sơ đồ khối hệ thống, lựa chọn stack-up PCB phù hợp, thiết kế anten vi dải tích hợp trực tiếp trên PCB, cũng như bố trí layout đường RF. 
